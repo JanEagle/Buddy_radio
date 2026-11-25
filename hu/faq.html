@@ -33,6 +33,7 @@
     <a href="#costs"><span class="f">Költség</span>A Claude számlád</a>
     <a href="#privacy"><span class="f">Adatvédelem</span>Mi hagyja el a gépedet</a>
     <a href="#safety"><span class="f">Biztonság</span>Rendszergazdai jog, figyelmeztetések</a>
+    <a href="#credits"><span class="f">Közreműködők</span>Hangok és licencek</a>
     <a href="#help"><span class="f">Segítség</span>Hibák és kérdések</a>
   </nav>
 
@@ -85,11 +86,28 @@
       <p>A DCS nem engedi, hogy a küldetésszkriptek fájlokat és hálózatot használjanak, hacsak a <code>MissionScripting.lua</code> meg nem engedi. A bridge-nek hálózat kell, hogy a küldetésadatot átadja a gépeden futó alkalmazásnak, ezért a Buddy kikapcsolja ezeket a korlátokat, az eredetit pedig <code>MissionScripting.lua.buddy-backup</code> néven megtartja. Sok szervereszköz ugyanezt a módosítást kéri.</p>
       <p>Ez az adott DCS minden küldetésére vonatkozik, ezért csak olyan küldetést futtass, amiben megbízol. A DCS frissítések visszaállítják az eredeti fájlt, és az alkalmazás DCS oldala jelzi, mikor kell újra engedélyezni a szkriptelést.</p>
       <h3>Miért írja a Windows, hogy megvédte a gépemet?</h3>
-      <p>A béta még nincs kódaláíró tanúsítvánnyal aláírva, ezért a Windows nem ismeri a kiadót. Válaszd a További információ, majd a Futtatás mindenképp lehetőséget, de csak a tőlünk, Discordon kapott telepítőnél. A támogatásokból elsőként tanúsítványt veszünk.</p>
+      <p>A béta még nincs kódaláíró tanúsítvánnyal aláírva, ezért a Windows nem ismeri a kiadót. Válaszd a További információ, majd a Futtatás mindenképp lehetőséget, de csak a kiadási oldalunkról letöltött, egyező ellenőrzőkódú telepítőnél. A támogatásokból elsőként tanúsítványt veszünk.</p>
       <h3>A vírusirtóm jelezte. Biztonságos?</h3>
-      <p>A gépi kódra fordított, aláíratlan alkalmazásokat a vírusirtók néha tévesen jelzik. Csak a Discordunkról kapott telepítőt futtasd, és írd meg, melyik vírusirtó jelezte, hogy bejelenthessük a téves riasztást.</p>
+      <p>A gépi kódra fordított, aláíratlan alkalmazásokat a vírusirtók néha tévesen jelzik. Minden kiadásnál ott a VirusTotal vizsgálat linkje, így láthatod, mit találtak a vírusirtók. Írd meg Discordon, melyik vírusirtó jelezte, és bejelentjük a téves riasztást.</p>
+      <h3>Honnan tudom, hogy a letöltésem eredeti?</h3>
+      <p>Csak erről a weboldalról vagy a <a href="https://github.com/JanEagle/buddy_radio_releases/releases/latest">GitHub kiadási oldalunkról</a> tölts le. A kiadási oldalon minden telepítő SHA-256 ellenőrzőkódja szerepel. A PowerShellben futtasd a <code>Get-FileHash</code> parancsot a letöltött fájlra, és hasonlítsd össze a kódot. Ha eltér, töröld a fájlt, és szólj nekünk. A telepítőt soha nem küldjük privát üzenetben.</p>
       <h3>Megnézhetem, mi fut a DCS-ben?</h3>
       <p>Igen. A bridge egy olvasható Lua szkript: <code>Scripts\Buddy\buddy_bridge.lua</code> a DCS Saved Games mappádban, és a <code>Scripts\Hooks\buddy_bridge_hook.lua</code> tölti be.</p>
+    </section>
+
+    <section id="credits">
+      <div class="station-head"><span class="f">Közreműködők</span><h2>Hangok és licencek</h2></div>
+      <p>Az állomások hangjai Piper hangok, és azért választottuk őket, mert a felvételeik szabad nyilvános használatot engednek. Az alkalmazás első indításakor a Piper saját oldaláról töltődnek le.</p>
+      <table class="comm">
+        <thead><tr><th scope="col">Hang</th><th scope="col">Állomás</th><th scope="col">Licenc</th></tr></thead>
+        <tbody>
+          <tr><td>Jenny (Dioco)</td><td>Overlord</td><td>CC BY 4.0</td></tr>
+          <tr><td>Ryan</td><td>Tower</td><td>CC BY-NC-SA 4.0, nem kereskedelmi használat</td></tr>
+          <tr><td>Joe</td><td>Paddles</td><td>Közkincs (public domain) felvételek</td></tr>
+          <tr><td>Alba</td><td>Buddy és a repterek ATIS-a</td><td>CC BY 4.0</td></tr>
+        </tbody>
+      </table>
+      <p>A beszédfelismerés a faster-whisper (MIT) az OpenAI Whisper modelljeivel (MIT). A Buddy Radio ingyenes, és minden garancia nélkül, ahogy van, használható.</p>
     </section>
 
     <section id="help">
@@ -108,7 +126,7 @@
       <p>Nem kapcsolódik az Eagle Dynamicshez vagy a DCS-SRS projekthez.</p>
     </div>
     <div>
-      <p>Az SRS External AWACS Mode protokollra épül a SkyEye (MIT) leírása alapján, ötletek az Avalanche110 AI_ATC projektjéből (CC0). Felhasznált eszközök: faster-whisper, Piper, Leaflet és OpenStreetMap.</p>
+      <p>Az SRS External AWACS Mode protokollra épül a SkyEye (MIT) leírása alapján, ötletek az Avalanche110 AI_ATC projektjéből (CC0). Felhasznált eszközök: faster-whisper, Piper a Jenny (Dioco), Alba, Joe és Ryan hangokkal, Leaflet és OpenStreetMap. Ingyenes, és minden garancia nélkül, ahogy van, használható.</p>
     </div>
   </div>
 </footer>

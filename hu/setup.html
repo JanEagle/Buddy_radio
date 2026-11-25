@@ -34,9 +34,12 @@
     <div class="access">
       <div>
         <h2>A telepítő</h2>
-        <p>A Buddy Radio zárt bétában van. Lépj be a Discordunkra, kérj korai hozzáférést, és elküldjük a telepítőt.</p>
+        <p>A Buddy Radio ingyenes. Töltsd le a Windowsos telepítőt a hivatalos GitHub kiadási oldalunkról, és lépj be a <a href="https://discord.gg/kqw8F5fNe6">Discordunkra</a> segítségért és hírekért.</p>
       </div>
-      <a class="btn primary" href="https://discord.gg/kqw8F5fNe6">Korai hozzáférést kérek</a>
+      <a class="btn primary" href="https://github.com/JanEagle/buddy_radio_releases/releases/latest">Letöltés Windowsra</a>
+    </div>
+    <div class="callout" id="check" style="max-width:820px">
+      <b>Ellenőrizd a letöltést.</b> A kiadási oldalon megtalálod a telepítő SHA-256 ellenőrzőkódját és VirusTotal vizsgálatát. A PowerShellben, a Letöltések mappában futtasd: <code>Get-FileHash .\BuddyRadio-Setup-0.9.7.exe</code> (a letöltött verzióval), és hasonlítsd össze a hosszú kódot a kiadási oldalon lévővel. Ha eltér, ne futtasd. A Buddy Radiót csak erről a weboldalról vagy a GitHub kiadási oldalunkról töltsd le.
     </div>
   </div>
 
@@ -80,7 +83,7 @@
       <ol class="steps" style="counter-reset:step 2">
         <li>
           <h3>Futtasd a telepítőt</h3>
-          <p>Kattints duplán a <code>BuddyRadio-Setup.exe</code> fájlra. Mivel a béta még nincs tanúsítvánnyal aláírva, a Windows előbb figyelmeztet. Válaszd a <b>További információ</b> (More info), majd a <b>Futtatás mindenképp</b> (Run anyway) lehetőséget.</p>
+          <p>Kattints duplán a <code>BuddyRadio-Setup.exe</code> fájlra. Mivel az alkalmazás még nincs tanúsítvánnyal aláírva, a Windows előbb figyelmeztet. Válaszd a <b>További információ</b> (More info), majd a <b>Futtatás mindenképp</b> (Run anyway) lehetőséget.</p>
           <figure class="figure">
             <svg class="smartscreen" viewBox="0 0 760 270" role="img" aria-label="A Windows védelmi figyelmeztetése: először További információ, utána Futtatás mindenképp.">
               <g>
@@ -108,7 +111,7 @@
                 <circle cx="80" cy="232" r="15" fill="#f2b705"/><text x="80" y="238" font-size="17" font-weight="800" text-anchor="middle" fill="#16191b">2</text>
               </g>
             </svg>
-            <figcaption>Vázlat a figyelmeztetésről (magyar Windowson: „A Windows megvédte a számítógépet”). Csak azt a telepítőt futtasd, amit tőlünk kaptál Discordon.</figcaption>
+            <figcaption>Vázlat a figyelmeztetésről (magyar Windowson: „A Windows megvédte a számítógépet”). Csak olyan telepítőt futtass, amelynek ellenőrzőkódja egyezik a kiadási oldalon lévővel.</figcaption>
           </figure>
           <p>Amikor a Windows megkérdezi, hogy az alkalmazás módosíthat-e az eszközön, válaszd az <b>Igen</b> gombot. Utána kattints végig a telepítőn: hagyd a javasolt mappát, pipáld be az asztali parancsikont, ha kéred, válaszd az <b>Install</b> gombot, és a végén hagyd bepipálva a <b>Start Buddy Radio</b> opciót.</p>
         </li>
@@ -251,7 +254,7 @@
       <p>Nem kapcsolódik az Eagle Dynamicshez vagy a DCS-SRS projekthez.</p>
     </div>
     <div>
-      <p>Az SRS External AWACS Mode protokollra épül a SkyEye (MIT) leírása alapján, ötletek az Avalanche110 AI_ATC projektjéből (CC0). Felhasznált eszközök: faster-whisper, Piper, Leaflet és OpenStreetMap.</p>
+      <p>Az SRS External AWACS Mode protokollra épül a SkyEye (MIT) leírása alapján, ötletek az Avalanche110 AI_ATC projektjéből (CC0). Felhasznált eszközök: faster-whisper, Piper a Jenny (Dioco), Alba, Joe és Ryan hangokkal, Leaflet és OpenStreetMap. Ingyenes, és minden garancia nélkül, ahogy van, használható.</p>
     </div>
   </div>
 </footer>

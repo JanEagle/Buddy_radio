@@ -34,9 +34,12 @@
     <div class="access">
       <div>
         <h2>Get the installer</h2>
-        <p>Buddy Radio is in a closed beta. Join our Discord and ask for early access, and we'll send you the installer.</p>
+        <p>Buddy Radio is free. Download the Windows installer from our official releases page on GitHub, and join our <a href="https://discord.gg/kqw8F5fNe6">Discord</a> for help and news.</p>
       </div>
-      <a class="btn primary" href="https://discord.gg/kqw8F5fNe6">Ask for early access</a>
+      <a class="btn primary" href="https://github.com/JanEagle/buddy_radio_releases/releases/latest">Download for Windows</a>
+    </div>
+    <div class="callout" id="check" style="max-width:820px">
+      <b>Check your download.</b> The releases page lists the installer's SHA-256 checksum and its VirusTotal scan. In PowerShell, in your Downloads folder, run <code>Get-FileHash .\BuddyRadio-Setup-0.9.7.exe</code> (with the version you downloaded) and compare the long code with the one on the releases page. If they differ, don't run it. Only download Buddy Radio from this website or our GitHub releases page.
     </div>
   </div>
 
@@ -80,7 +83,7 @@
       <ol class="steps" style="counter-reset:step 2">
         <li>
           <h3>Run the installer</h3>
-          <p>Double-click <code>BuddyRadio-Setup.exe</code>. Because the beta isn't signed with a certificate yet, Windows warns you first. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+          <p>Double-click <code>BuddyRadio-Setup.exe</code>. Because the app isn't signed with a certificate yet, Windows warns you first. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
           <figure class="figure">
             <svg class="smartscreen" viewBox="0 0 760 270" role="img" aria-label="The Windows protected your PC warning: first choose More info, then Run anyway.">
               <g>
@@ -108,7 +111,7 @@
                 <circle cx="80" cy="232" r="15" fill="#f2b705"/><text x="80" y="238" font-size="17" font-weight="800" text-anchor="middle" fill="#16191b">2</text>
               </g>
             </svg>
-            <figcaption>A sketch of the warning. Only run the installer you got from us on Discord.</figcaption>
+            <figcaption>A sketch of the warning. Only run an installer whose checksum matches the releases page.</figcaption>
           </figure>
           <p>When Windows asks whether the app can make changes to your device, choose <b>Yes</b>. Then click through the installer: keep the suggested folder, tick the desktop shortcut if you want one, choose <b>Install</b>, and leave <b>Start Buddy Radio</b> ticked at the end.</p>
         </li>
@@ -251,7 +254,7 @@
       <p>Not affiliated with Eagle Dynamics or the DCS-SRS project.</p>
     </div>
     <div>
-      <p>Built on the SRS External AWACS Mode protocol as documented by SkyEye (MIT), ideas from AI_ATC by Avalanche110 (CC0), faster-whisper, Piper, Leaflet and OpenStreetMap.</p>
+      <p>Built on the SRS External AWACS Mode protocol as documented by SkyEye (MIT), ideas from AI_ATC by Avalanche110 (CC0), faster-whisper, Piper with the Jenny (Dioco), Alba, Joe and Ryan voices, Leaflet and OpenStreetMap. Free and provided as is, without warranty.</p>
     </div>
   </div>
 </footer>
